@@ -10,43 +10,23 @@
 - Started in 2006 with Windows Forms and .NET 1.1 and has since followed the evolution of the platform through to .NET Core 8+.
 - Experienced in developing and leading complex enterprise applications spanning web applications, REST/SOAP APIs, and background processes.
 - Passionate about coaching/mentoring and delivering high-quality solutions.
+- Assumed the roles of Developer, Tech Leader, Scrum Master, Architect
+- Mostly working in the Government sector, specifically with European Structural and Investment Funds (ESIF)
 
-**Industry:** IT Services / IT Consulting
-
-**Roles:** Developer, Tech Leader, Scrum Master, Architect
-
-**Sector:** Government, European Structural and Investment Funds (ESIF)
 
 ---
 
 ## Skills
 
-### Languages & Frameworks
-- C# · .NET Framework · ASP.NET Core · ASP.NET MVC · ASP.NET Razor
-- Entity Framework Core · REST APIs · WPF
-- JavaScript · jQuery · HTML · CSS
-
-### Legacy
-- ASP.NET Web Forms · WinForms · WCF · SOAP Services
-
-### Databases
-- Microsoft SQL Server · SSRS · Oracle
-
-### Cloud & DevOps
-- Microsoft Azure · Azure DevOps · CI/CD Pipelines · Azure Artifacts / Feeds
-
-### Tools & Libraries
-- Syncfusion
-
-### Legacy Tools
-- Crystal Reports
-
-### Methodologies & Practices
-- Scrum · SOLID Design Principles · Code Review · Optimization · WCAG
-- Architecture · Technical Solution Design
-
-### Leadership
-- Team Leadership · Technical Leadership · Coaching & Mentoring
+| | |
+|---|---|
+| **Languages & Frameworks** | C# · .NET Framework · ASP.NET Core · ASP.NET MVC · ASP.NET Razor · Blazor · Entity Framework Core · REST APIs · WPF · JavaScript · HTML · CSS |
+| **Databases** | Microsoft SQL Server · SSRS · Oracle |
+| **Cloud & DevOps** | Microsoft Azure · Azure DevOps · CI/CD Pipelines · Azure Artifacts / Feeds |
+| **Tools & Libraries** | Syncfusion |
+| **Methodologies & Practices** | Scrum · SOLID Design Principles · Code Review · Optimization · WCAG · Architecture · Technical Solution Design |
+| **Leadership** | Team Leadership · Technical Leadership · Coaching & Mentoring |
+| **Legacy** | ASP.NET Web Forms · WinForms · WCF · SOAP Services · jQuery · Crystal Reports |
 ___
 
 ## Projects
