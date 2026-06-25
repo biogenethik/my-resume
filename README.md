@@ -2,7 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-andrepepper-blue?logo=linkedin)](https://www.linkedin.com/in/andrepepper/)
 
-*Last updated: June 2026*
+*updated on: June 2026*
 
 ## About
 
@@ -74,30 +74,44 @@ ___
 - **Customer:** IDR - Instituto de Desenvolvimento Regional
 - **Mission:** Maintenance and evolution of the front and back office of the PT2020 community fund management system for the Autonomous Region of Madeira
 - **Role:** Developer
+
+### POCH Backoffice
 **Axians Portugal** · *2020 – 2021*
 - **Customer:** IGeFE - Instituto de Gestão Financeira da Educação
 - **Mission:** Maintenance and redesign of some features with performance issues
 - **Role:** Developer
+
+### POSEUR's SIGMA
 **Axians Portugal** · *2020 – 2021*
 - **Customer:** POSEUR - Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos
 - **Mission:** Maintenance and refactoring of modules that were not responding to the real needs of the customer
 - **Role:** Developer
+
+### CCDRN's SIGMA
 **Novabase** · *2018 – 2020*
 - **Customer:** CCDR-N - Comissão de Coordenação e Desenvolvimento Regional do Norte
 - **Mission:** Maintain, detect technical and functional problems, and improve the functioning of the project
 - **Role:** Developer
+
+### Balcão 2020
 **Novabase** · *Jan 2014 – Jan 2018*
 - **Customer:** ADC - Agência para o Desenvolvimento e Coesão
 - **Mission:** Lead the development of the access point to the Regional and Thematic Operational Programs financed by "Fundos Estruturais e de Investimento Europeus (FEEI)", for everyone wishing to apply their projects for funding
 - **Role:** Developer
+
+### EQ BEI
 **Novabase** · *2013 – 2014*
 - **Customer:** ex-IFDR (now ADC - Agência para o Desenvolvimento e Coesão)
 - **Mission:** Develop a platform to receive applications submitted under the "Empréstimo-Quadro", signed between BEI – Banco Europeu de Investimento and Portugal
 - **Role:** Developer
+
+### QREN EQ Information System
 **Novabase** · *Jan 2010 – Sep 2013*
 - **Customer:** ex-IFDR (now ADC - Agência para o Desenvolvimento e Coesão)
 - **Mission:** Development of WCF Services to ensure interoperability with external entities; Maintenance of web platforms
 - **Role:** Developer
+
+### GESTURBE
 **Novabase** · *2012*
 - **Customer:** CML - Câmara Municipal de Lisboa
 - **Role:** Developer
@@ -113,10 +127,14 @@ ___
 - **Customer:** ITIJ - Instituto das Tecnologias de Informação na Justiça
 - **Mission:** Technological migration of webservices, from .asmx to .svc (WCF)
 - **Role:** Developer
+
+### eCensos 2011
 **Novabase** · *2008 – 2010*
 - **Customer:** INE - Instituto Nacional de Estatística
 - **Mission:** Develop a platform to allow Portuguese citizens to fill the "census" questionnaire, for the first time, in a digital way
 - **Role:** Developer
+
+### Web Platform for a Car Dealership
 **TEAMSOFT Assessoria Informática** · *2007 – 2008*
 - **Role:** Developer
 
@@ -145,6 +163,7 @@ ___
 
 ### Recent
 - GitHub Copilot (Pluralsight)
+- Dependency Injection (Pluralsight)
 
 ### Microsoft Official Curriculum
 - 10263A: Developing WCF with VS2010
