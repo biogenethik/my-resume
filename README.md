@@ -1,11 +1,15 @@
 # André Alexandre Pimenta Rodrigues
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-andrepepper-blue?logo=linkedin)](https://www.linkedin.com/in/andrepepper/)
+
+*Last updated: June 2026*
+
 ## About
 
-- Senior Software Engineer with 20+ years of experience in the Microsoft technology stack, specializing in .NET, C#, ASP.NET, and SQL Server.
-Started in 2006 with Windows Forms and .NET 1.1 and has since followed the evolution of the platform through to .NET Core 8+.
-- Developing and leading complex enterprise applications spanning web applications, SOAP and REST API and background console processes.
-Strong technical expertise, passionate about coaching/mentoring, and delivering high-quality solutions.
+- Senior Software Engineer with 20 years of experience in the Microsoft technology stack, specializing in .NET, C#, ASP.NET, and SQL Server.
+- Started in 2006 with Windows Forms and .NET 1.1 and has since followed the evolution of the platform through to .NET Core 8+.
+- Experienced in developing and leading complex enterprise applications spanning web applications, REST/SOAP APIs, and background processes.
+- Passionate about coaching/mentoring and delivering high-quality solutions.
 
 **Industry:** IT Services / IT Consulting
 
@@ -18,19 +22,24 @@ Strong technical expertise, passionate about coaching/mentoring, and delivering 
 ## Skills
 
 ### Languages & Frameworks
-- C# · .NET Framework · ASP.NET Core · ASP.NET MVC · ASP.NET Web Forms · ASP.NET Razor
-- Blazor · WPF · WinForms · WCF · Entity Framework Core · REST APIs · SOAP Services
-- Console Applications · Background Tasks / Jobs
+- C# · .NET Framework · ASP.NET Core · ASP.NET MVC · ASP.NET Razor
+- Entity Framework Core · REST APIs · WPF
 - JavaScript · jQuery · HTML · CSS
+
+### Legacy
+- ASP.NET Web Forms · WinForms · WCF · SOAP Services
 
 ### Databases
 - Microsoft SQL Server · SSRS · Oracle
 
 ### Cloud & DevOps
-- Microsoft Azure · Azure DevOps
+- Microsoft Azure · Azure DevOps · CI/CD Pipelines · Azure Artifacts / Feeds
 
 ### Tools & Libraries
-- Syncfusion · Crystal Reports
+- Syncfusion
+
+### Legacy Tools
+- Crystal Reports
 
 ### Methodologies & Practices
 - Scrum · SOLID Design Principles · Code Review · Optimization · WCAG
@@ -64,65 +73,61 @@ ___
 **Axians Portugal** · *2021 – Mar 2023*
 - **Customer:** IDR - Instituto de Desenvolvimento Regional
 - **Mission:** Maintenance and evolution of the front and back office of the PT2020 community fund management system for the Autonomous Region of Madeira
-
-### POCH Backoffice
+- **Role:** Developer
 **Axians Portugal** · *2020 – 2021*
 - **Customer:** IGeFE - Instituto de Gestão Financeira da Educação
 - **Mission:** Maintenance and redesign of some features with performance issues
-
-### POSEUR's SIGMA
+- **Role:** Developer
 **Axians Portugal** · *2020 – 2021*
 - **Customer:** POSEUR - Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos
 - **Mission:** Maintenance and refactoring of modules that were not responding to the real needs of the customer
-
-### CCDRN's SIGMA
+- **Role:** Developer
 **Novabase** · *2018 – 2020*
 - **Customer:** CCDR-N - Comissão de Coordenação e Desenvolvimento Regional do Norte
 - **Mission:** Maintain, detect technical and functional problems, and improve the functioning of the project
-
-### Balcão 2020
+- **Role:** Developer
 **Novabase** · *Jan 2014 – Jan 2018*
 - **Customer:** ADC - Agência para o Desenvolvimento e Coesão
 - **Mission:** Lead the development of the access point to the Regional and Thematic Operational Programs financed by "Fundos Estruturais e de Investimento Europeus (FEEI)", for everyone wishing to apply their projects for funding
-
-### EQ BEI
+- **Role:** Developer
 **Novabase** · *2013 – 2014*
 - **Customer:** ex-IFDR (now ADC - Agência para o Desenvolvimento e Coesão)
 - **Mission:** Develop a platform to receive applications submitted under the "Empréstimo-Quadro", signed between BEI – Banco Europeu de Investimento and Portugal
-
-### QREN EQ Information System
+- **Role:** Developer
 **Novabase** · *Jan 2010 – Sep 2013*
 - **Customer:** ex-IFDR (now ADC - Agência para o Desenvolvimento e Coesão)
 - **Mission:** Development of WCF Services to ensure interoperability with external entities; Maintenance of web platforms
-
-### GESTURBE
+- **Role:** Developer
 **Novabase** · *2012*
 - **Customer:** CML - Câmara Municipal de Lisboa
+- **Role:** Developer
 
 ### IDR's Frontoffice and Backoffice for "QREN"
 **Novabase** · *2010 – 2011*
 - **Customer:** IDR - Instituto de Desenvolvimento Regional
 - **Mission:** Maintenance and evolution of the front office and back office of the QREN community fund management system for the Autonomous Region of Madeira
+- **Role:** Developer
 
 ### Empresa na Hora
 **Novabase** · *2010*
 - **Customer:** ITIJ - Instituto das Tecnologias de Informação na Justiça
 - **Mission:** Technological migration of webservices, from .asmx to .svc (WCF)
-
-### eCensos 2011
+- **Role:** Developer
 **Novabase** · *2008 – 2010*
 - **Customer:** INE - Instituto Nacional de Estatística
 - **Mission:** Develop a platform to allow Portuguese citizens to fill the "census" questionnaire, for the first time, in a digital way
-
-### Web Platform for a Car Dealership
+- **Role:** Developer
 **TEAMSOFT Assessoria Informática** · *2007 – 2008*
+- **Role:** Developer
 
 ### Web Platform for Internal Expense Management
 **TEAMSOFT Assessoria Informática** · *2007 – 2008*
 - **Customer:** Danone
+- **Role:** Developer
 
 ### BAPS - Budgets, Assets and Purchase System
 **TEAMSOFT Assessoria Informática** · *2006 – 2007*
+- **Role:** Developer
 
 ---
 
@@ -138,6 +143,10 @@ ___
 
 ## Courses
 
+### Recent
+- GitHub Copilot (Pluralsight)
+
+### Microsoft Official Curriculum
 - 10263A: Developing WCF with VS2010
 - 2310C: Developing Web Applications using MSVS 2008
 - 2956B: Core Foundations of MS.NET 2.0 Development
