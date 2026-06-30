@@ -8,7 +8,7 @@
 
 - Senior Software Engineer with 20 years of experience in the Microsoft technology stack, specializing in .NET, C#, ASP.NET, and SQL Server.
 - Started in 2006 with Windows Forms and .NET 1.1 and has since followed the evolution of the platform through to .NET Core 8+.
-- Experienced in developing and leading complex enterprise applications spanning web applications, REST/SOAP APIs, and background processes.
+- Experienced in developing and leading complex enterprise applications spanning web applications, APIs, and background processes.
 - Passionate about coaching/mentoring and delivering high-quality solutions.
 - Assumed the roles of Developer, Tech Leader, Scrum Master, Architect
 - Mostly working in the Government sector, specifically with European Structural and Investment Funds (ESIF)
@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| **Languages & Frameworks** | C# · .NET Framework · ASP.NET Core · ASP.NET MVC · ASP.NET Razor · Blazor · Entity Framework Core · REST APIs · WPF · JavaScript · HTML · CSS |
-| **Databases** | Microsoft SQL Server · SSRS · Oracle |
+| **Languages & Frameworks** | C# · .NET Framework · ASP.NET Core · ASP.NET MVC · ASP.NET Razor · Blazor · Entity Framework · REST APIs · WPF · JavaScript · HTML · CSS |
+| **Databases** | Microsoft SQL Server · MySQL |
 | **Cloud & DevOps** | Microsoft Azure · Azure DevOps · CI/CD Pipelines · Azure Artifacts / Feeds |
-| **Tools & Libraries** | Syncfusion |
+| **Tools & Libraries** | jQuery · Bootstrap · Syncfusion . AutoMapper|
 | **Methodologies & Practices** | Scrum · SOLID Design Principles · Code Review · Optimization · WCAG · Architecture · Technical Solution Design |
 | **Leadership** | Team Leadership · Technical Leadership · Coaching & Mentoring |
-| **Legacy** | ASP.NET Web Forms · WinForms · WCF · SOAP Services · jQuery · Crystal Reports |
+| **Legacy** | ASP.NET Web Forms · WinForms · WCF · SOAP Services · Crystal Reports |
 ___
 
 ## Projects
