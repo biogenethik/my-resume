@@ -23,8 +23,8 @@
 | **Lifecycle Management** | Azure DevOps · Jira · Git |
 | **AI** | GitHub Copilot |
 | **Development Tools** | Visual Studio · SQL Server Management Studio · Postman |
-| **Standards** | WCAG · SOLID |
-| **Methodologies** | Scrum · Code Review |
+| **Standards** | WCAG · SOLID · GDPR · ISO 27001 |
+| **Methodologies** | Agile · Scrum · Code Review · CI/CD · Clean Architecture · Design Patterns |
 | **Leadership** | Team Leadership · Technical Leadership · Coaching & Mentoring |
 
 
@@ -77,7 +77,7 @@ Escola Dr. Vasco Moniz, Vila Franca de Xira
 ## Languages
 
 - **Portuguese** — Native
-- **English** — Professional working proficiency
+- **English** — Full professional proficiency
 
 ## Projects
 
