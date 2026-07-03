@@ -31,12 +31,159 @@
 
 ## Experience
 
-| Company | Period | Roles |
-|---|---|---|
-| **Axians Portugal** | 2020 – Present | Senior Developer · Tech Leader · Architect |
-| **Novabase** | 2008 – 2020 | Developer · Tech Leader · Scrum Master |
-| **TEAMSOFT Assessoria Informática** | 2006 – 2008 | Developer |
+<details>
+<summary><strong>Axians Portugal</strong> · 2020 – Present · Senior Developer · Tech Leader · Architect</summary>
 
+---
+**Projects:**
+
+#### ASE Backoffice
+*Jul 2025 – Present*
+- **Customer:** IGeFE – Instituto de Gestão Financeira da Educação, IP
+- **Role:** Tech Leader
+- **Mission:** Maintenance and re-architecture in order to improve performance
+- **Tech:** [TODO: e.g., C# · ASP.NET Core · SQL Server · Azure DevOps]
+- **Highlights:** [TODO: e.g., Reduced page load times by X%, redesigned critical modules]
+
+#### PRR
+*Oct 2024 – Jul 2025*
+- **Customer:** PRR
+- **Role:** Tech Leader
+- **Mission:** [TODO: describe the specific mission — current text is identical to ASE]
+- **Tech:** [TODO]
+- **Highlights:** [TODO]
+
+#### SPTD
+*Mar 2023 – Oct 2024*
+- **Customer:** ADC – Agência para o Desenvolvimento e Coesão
+- **Role:** Senior Developer
+- **Mission:** Adaptation and refactoring of the backoffice to support PT2030
+- **Tech:** [TODO]
+- **Highlights:** [TODO]
+
+#### Composables
+*Jul 2022 – Mar 2023*
+- **Customer:** ADC – Agência para o Desenvolvimento e Coesão
+- **Role:** Team/Tech Leader · Scrum Master · Senior Developer
+- **Mission:** Design and development of a generic backoffice platform for multiple clients to manage Community Funds 2030
+- **Tech:** [TODO]
+- **Highlights:** [TODO: e.g., Led a team of X developers, defined architecture from scratch]
+
+#### IDR's SIGMA
+*2021 – Mar 2023*
+- **Customer:** IDR – Instituto de Desenvolvimento Regional
+- **Role:** Developer
+- **Mission:** Maintenance and evolution of the PT2020 community fund management system for the Autonomous Region of Madeira
+- **Tech:** [TODO]
+
+#### POCH Backoffice
+*2020 – 2021*
+- **Customer:** IGeFE – Instituto de Gestão Financeira da Educação
+- **Role:** Developer
+- **Mission:** Redesign of features with performance issues
+- **Tech:** [TODO]
+
+#### POSEUR's SIGMA
+*2020 – 2021*
+- **Customer:** POSEUR – Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos
+- **Role:** Developer
+- **Mission:** Refactoring of modules to better align with real customer needs
+- **Tech:** [TODO]
+
+---
+</details>
+
+<details>
+<summary><strong>Novabase</strong> · 2008 – 2020 · Developer · Tech Leader · Scrum Master</summary>
+
+---
+**Projects:**
+
+#### CCDRN's SIGMA
+*2018 – 2020*
+- **Customer:** CCDR-N – Comissão de Coordenação e Desenvolvimento Regional do Norte
+- **Role:** Developer
+- **Mission:** Troubleshooting, performance improvements, and ongoing maintenance
+- **Tech:** [TODO]
+
+#### Balcão 2020
+*Jan 2014 – Jan 2018*
+- **Customer:** ADC – Agência para o Desenvolvimento e Coesão
+- **Role:** [TODO: "Developer" or "Lead Developer"? Mission says you led the development]
+- **Mission:** Development of the portal for applying to Regional and Thematic Operational Programs funded by European Structural and Investment Funds (FEEI)
+- **Tech:** [TODO]
+- **Highlights:** [TODO: this was a 4-year project — worth highlighting achievements]
+
+#### EQ BEI
+*2013 – 2014*
+- **Customer:** ex-IFDR (now ADC – Agência para o Desenvolvimento e Coesão)
+- **Role:** Developer
+- **Mission:** Development of a platform for applications under the "Empréstimo-Quadro" between BEI and Portugal
+- **Tech:** [TODO]
+
+#### QREN EQ Information System
+*Jan 2010 – Sep 2013*
+- **Customer:** ex-IFDR (now ADC – Agência para o Desenvolvimento e Coesão)
+- **Role:** Developer
+- **Mission:** Development of WCF Services for interoperability with external entities; maintenance of web platforms
+- **Tech:** [TODO]
+
+#### GESTURBE
+*2012*
+- **Customer:** CML – Câmara Municipal de Lisboa
+- **Role:** Developer
+- **Mission:** [TODO: describe what the project was about]
+- **Tech:** [TODO]
+
+#### IDR's Frontoffice and Backoffice for QREN
+*2010 – 2011*
+- **Customer:** IDR – Instituto de Desenvolvimento Regional
+- **Role:** Developer
+- **Mission:** Maintenance and evolution of the QREN community fund management system for the Autonomous Region of Madeira
+- **Tech:** [TODO]
+
+#### Empresa na Hora
+*2010*
+- **Customer:** ITIJ – Instituto das Tecnologias de Informação na Justiça
+- **Role:** Developer
+- **Mission:** Migration of web services from .asmx to WCF (.svc)
+- **Tech:** [TODO]
+
+#### eCensos 2011
+*2008 – 2010*
+- **Customer:** INE – Instituto Nacional de Estatística
+- **Role:** Developer
+- **Mission:** Development of a platform enabling Portuguese citizens to complete the national census digitally for the first time
+- **Tech:** [TODO]
+- **Highlights:** [TODO: this is a high-impact, nationally visible project — worth highlighting]
+
+---
+</details>
+
+<details>
+<summary><strong>TEAMSOFT Assessoria Informática</strong> · 2006 – 2008 · Developer</summary>
+
+---
+**Projects:**
+
+#### BAPS — Budgets, Assets and Purchase System
+*2006 – 2007*
+- **Role:** Developer
+- **Tech:** [TODO]
+
+#### Web Platform for Internal Expense Management
+*2007 – 2008*
+- **Customer:** Danone
+- **Role:** Developer
+- **Tech:** [TODO]
+
+#### Web Platform for a Car Dealership
+*2007 – 2008*
+- **Role:** Developer
+- **Tech:** [TODO]
+---
+
+</details>
 
 ## Certifications
 
@@ -45,7 +192,6 @@
 | Certified Scrum Master | Scrum Alliance | May 2015 | 000418422 |
 | .NET Framework 3.5, ASP.NET Applications | Microsoft | Aug 2011 | D250-7285 |
 | .NET Framework 4, Service Communication Applications | Microsoft | Sep 2011 | D504-0169 |
-
 
 ## Courses
 
@@ -63,7 +209,6 @@
 | 6463A: VS 2008 ASP.NET 3.5 | Microsoft |
 | M50066A: LINQ with C# 3.0 | Microsoft |
 
-
 ## Education
 
 | Degree | Institution |
@@ -72,114 +217,9 @@
 | Curso Profissional — **Análise e Programação de Sistemas de Informação** | CITEFORMA, Lisboa |
 | Ensino Secundário — **Artes** | Escola Dr. Vasco Moniz, Vila Franca de Xira |
 
-
 ## Languages
 
 | Language | Proficiency |
 |---|---|
 | Portuguese | Native |
 | English | Full professional proficiency |
-
-## Projects
-
-### ASE Backoffice
-**Axians Portugal** · *Jul 2025 – Present*
-- **Customer:** IGeFE – Instituto de Gestão Financeira da Educação, IP
-- **Mission:** Maintenance and re-architecture in order to improve performance
-- **Role:** Tech Leader
-
-### PRR
-**Axians Portugal** · *Oct 2024 – Jul 2025*
-- **Customer:** PRR
-- **Mission:** Maintenance and re-architecture in order to improve performance
-- **Role:** Tech Leader
-
-### SPTD
-**Axians Portugal** · *Mar 2023 – Oct 2024*
-- **Customer:** ADC - Agência para o Desenvolvimento e Coesão
-- **Mission:** Adaptation / Refactoring of the backoffice to make it also compatible with PT2030
-- **Role:** Senior Developer
-
-### Composables
-**Axians Portugal** · *Jul 2022 – Mar 2023*
-- **Customer:** ADC - Agência para o Desenvolvimento e Coesão
-- **Mission:** Create a generic backoffice platform for different clients to manage Community Funds 2030
-- **Roles:** Team/Tech Leader, Scrum Master, Senior Developer
-
-### IDR's SIGMA
-**Axians Portugal** · *2021 – Mar 2023*
-- **Customer:** IDR - Instituto de Desenvolvimento Regional
-- **Mission:** Maintenance and evolution of the front and back office of the PT2020 community fund management system for the Autonomous Region of Madeira
-- **Role:** Developer
-
-### POCH Backoffice
-**Axians Portugal** · *2020 – 2021*
-- **Customer:** IGeFE - Instituto de Gestão Financeira da Educação
-- **Mission:** Maintenance and redesign of some features with performance issues
-- **Role:** Developer
-
-### POSEUR's SIGMA
-**Axians Portugal** · *2020 – 2021*
-- **Customer:** POSEUR - Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos
-- **Mission:** Maintenance and refactoring of modules that were not responding to the real needs of the customer
-- **Role:** Developer
-
-### CCDRN's SIGMA
-**Novabase** · *2018 – 2020*
-- **Customer:** CCDR-N - Comissão de Coordenação e Desenvolvimento Regional do Norte
-- **Mission:** Maintain, detect technical and functional problems, and improve the functioning of the project
-- **Role:** Developer
-
-### Balcão 2020
-**Novabase** · *Jan 2014 – Jan 2018*
-- **Customer:** ADC - Agência para o Desenvolvimento e Coesão
-- **Mission:** Lead the development of the access point to the Regional and Thematic Operational Programs financed by "Fundos Estruturais e de Investimento Europeus (FEEI)", for everyone wishing to apply their projects for funding
-- **Role:** Developer
-
-### EQ BEI
-**Novabase** · *2013 – 2014*
-- **Customer:** ex-IFDR (now ADC - Agência para o Desenvolvimento e Coesão)
-- **Mission:** Develop a platform to receive applications submitted under the "Empréstimo-Quadro", signed between BEI – Banco Europeu de Investimento and Portugal
-- **Role:** Developer
-
-### QREN EQ Information System
-**Novabase** · *Jan 2010 – Sep 2013*
-- **Customer:** ex-IFDR (now ADC - Agência para o Desenvolvimento e Coesão)
-- **Mission:** Development of WCF Services to ensure interoperability with external entities; Maintenance of web platforms
-- **Role:** Developer
-
-### GESTURBE
-**Novabase** · *2012*
-- **Customer:** CML - Câmara Municipal de Lisboa
-- **Role:** Developer
-
-### IDR's Frontoffice and Backoffice for "QREN"
-**Novabase** · *2010 – 2011*
-- **Customer:** IDR - Instituto de Desenvolvimento Regional
-- **Mission:** Maintenance and evolution of the front office and back office of the QREN community fund management system for the Autonomous Region of Madeira
-- **Role:** Developer
-
-### Empresa na Hora
-**Novabase** · *2010*
-- **Customer:** ITIJ - Instituto das Tecnologias de Informação na Justiça
-- **Mission:** Technological migration of webservices, from .asmx to .svc (WCF)
-- **Role:** Developer
-
-### eCensos 2011
-**Novabase** · *2008 – 2010*
-- **Customer:** INE - Instituto Nacional de Estatística
-- **Mission:** Develop a platform to allow Portuguese citizens to fill the "census" questionnaire, for the first time, in a digital way
-- **Role:** Developer
-
-### Web Platform for a Car Dealership
-**TEAMSOFT Assessoria Informática** · *2007 – 2008*
-- **Role:** Developer
-
-### Web Platform for Internal Expense Management
-**TEAMSOFT Assessoria Informática** · *2007 – 2008*
-- **Customer:** Danone
-- **Role:** Developer
-
-### BAPS - Budgets, Assets and Purchase System
-**TEAMSOFT Assessoria Informática** · *2006 – 2007*
-- **Role:** Developer
