@@ -49,35 +49,36 @@
 
 ## Courses
 
-- GitHub Copilot (Pluralsight)
-- Dependency Injection (Pluralsight)
-- Compliance ISO 27001
-- Risk Management
-- 10263A: Developing WCF with VS2010
-- 2310C: Developing Web Applications using MSVS 2008
-- 2956B: Core Foundations of MS.NET 2.0 Development
-- 2957B: Advanced Foundations of MS.NET 2.0 Development
-- 6158C: Updating your SQL Server Skills to SQL Server 2008
-- 6463A: VS 2008 ASP.NET 3.5
-- M50066A: LINQ with C# 3.0
+| Course | Provider |
+|---|---|
+| GitHub Copilot | Pluralsight |
+| Dependency Injection | Pluralsight |
+| Compliance ISO 27001 | |
+| Risk Management | |
+| 10263A: Developing WCF with VS2010 | Microsoft |
+| 2310C: Developing Web Applications using MSVS 2008 | Microsoft |
+| 2956B: Core Foundations of MS.NET 2.0 Development | Microsoft |
+| 2957B: Advanced Foundations of MS.NET 2.0 Development | Microsoft |
+| 6158C: Updating your SQL Server Skills to SQL Server 2008 | Microsoft |
+| 6463A: VS 2008 ASP.NET 3.5 | Microsoft |
+| M50066A: LINQ with C# 3.0 | Microsoft |
 
 
 ## Education
 
-**Curso de Especialização Tecnológica (CET nivel 4) -> Programação**
-CITEFORMA, Lisboa
-
-**Curso Profissional -> Análise e Programação de Sistemas de Informação**
-CITEFORMA, Lisboa
-
-**Ensino Secundário -> Artes**
-Escola Dr. Vasco Moniz, Vila Franca de Xira
+| Degree | Institution |
+|---|---|
+| Curso de Especialização Tecnológica (CET nivel 4) — **Programação** | CITEFORMA, Lisboa |
+| Curso Profissional — **Análise e Programação de Sistemas de Informação** | CITEFORMA, Lisboa |
+| Ensino Secundário — **Artes** | Escola Dr. Vasco Moniz, Vila Franca de Xira |
 
 
 ## Languages
 
-- **Portuguese** — Native
-- **English** — Full professional proficiency
+| Language | Proficiency |
+|---|---|
+| Portuguese | Native |
+| English | Full professional proficiency |
 
 ## Projects
 
