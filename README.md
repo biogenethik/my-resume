@@ -1,8 +1,10 @@
 # André Alexandre Pimenta Rodrigues
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-andrepepper-blue?logo=linkedin)](https://www.linkedin.com/in/andrepepper/)
-
-*updated on: July 2026*
+| | |
+|---|---|
+| **Location** | Castanheira do Ribatejo, Portugal |
+| **Birthday** | 11 March 1984 (42 years) |
+| **Contact** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-andrepepper-blue?logo=linkedin)](https://www.linkedin.com/in/andrepepper/) |
 
 ## About
 
@@ -45,9 +47,9 @@
 - **Tech:** [TODO: e.g., C# · ASP.NET Core · SQL Server · Azure DevOps]
 - **Highlights:** [TODO: e.g., Reduced page load times by X%, redesigned critical modules]
 
-#### PRR
+#### PRR - Plano de Recuperação e Resiliência
 *Oct 2024 – Jul 2025*
-- **Customer:** PRR
+- **Customer:** Recuperar Portugal
 - **Role:** Tech Leader
 - **Mission:** [TODO: describe the specific mission — current text is identical to ASE]
 - **Tech:** [TODO]
@@ -223,3 +225,6 @@
 |---|---|
 | Portuguese | Native |
 | English | Full professional proficiency |
+
+---
+*updated on: July 2026*
