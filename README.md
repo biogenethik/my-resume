@@ -2,31 +2,32 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-andrepepper-blue?logo=linkedin)](https://www.linkedin.com/in/andrepepper/)
 
-*updated on: June 2026*
+*updated on: July 2026*
 
 ## About
 
 - Senior Software Engineer with 20 years of experience
 - Assumed roles as Developer, Tech Leader, Architect
-- Mostly worked on government sector, specifically with European Structural and Investment Funds (ESIF)
+- Mostly worked in the government sector, specifically with European Structural and Investment Funds (ESIF)
 - Motivated about delivering high-quality solutions
 - Passionate about coaching/mentoring juniors
 
----
 
 ## Main Skills
 
 | | |
 |---|---|
 | **Languages** | C# · JavaScript · HTML · CSS |
-| **Frameworks** | .NET 8+ · .NET Framework · ASP.NET Core · Razor · Entity Framework · WPF |
+| **Frameworks** | .NET 8+ · .NET Framework · ASP.NET Core · Razor · Entity Framework Core|
 | **Databases** | Microsoft SQL Server · MySQL |
-| **Cloud** | Azure DevOps |
 | **Libraries** | jQuery · Bootstrap · Syncfusion · AutoMapper |
+| **Lifecycle Management** | Azure DevOps · Jira |
 | **AI** | GitHub Copilot |
-| **Methodologies** | Scrum · SOLID · Code Review · WCAG |
+| **Standards** | WCAG · SOLID |
+| **Methodologies** | Scrum · Code Review |
 | **Leadership** | Team Leadership · Technical Leadership · Coaching & Mentoring |
-___
+
+
 
 ## Experience
 
@@ -36,7 +37,6 @@ ___
 | **Novabase** | 2008 – 2020 | Developer · Tech Leader · Scrum Master |
 | **TEAMSOFT Assessoria Informática** | 2006 – 2008 | Developer |
 
----
 
 ## Certifications
 
@@ -46,7 +46,6 @@ ___
 | .NET Framework 3.5, ASP.NET Applications | Microsoft | Aug 2011 | D250-7285 |
 | .NET Framework 4, Service Communication Applications | Microsoft | Sep 2011 | D504-0169 |
 
----
 
 ## Courses
 
@@ -66,11 +65,10 @@ ___
 - M50066A: LINQ with C# 3.0
 
 
----
 
 ## Education
 
-**Curso de Especialização Técnologica (CET nivel 4) -> Programação**
+**Curso de Especialização Tecnológica (CET nivel 4) -> Programação**
 CITEFORMA, Lisboa
 
 **Curso Profissional -> Análise e Programação de Sistemas de Informação**
@@ -79,14 +77,12 @@ CITEFORMA, Lisboa
 **Ensino Secundário -> Artes**
 Escola Dr. Vasco Moniz, Vila Franca de Xira
 
----
 
 ## Languages
 
 - **Portuguese** — Native
 - **English** — Professional working proficiency
 
----
 
 ## Personal Interests
 
@@ -96,24 +92,23 @@ Escola Dr. Vasco Moniz, Vila Franca de Xira
 - Traveling
 - Visual arts — painting on canvas (has participated in exhibitions)
 
----
 
 ## Projects
 
 ### ASE Backoffice
 **Axians Portugal** · *Jul 2025 – Present*
 - **Customer:** IGeFE – Instituto de Gestão Financeira da Educação, IP
-- **Mission:** Maintenance and re-arquitecture in order to improve performance
+- **Mission:** Maintenance and re-architecture in order to improve performance
 - **Role:** Tech Leader
 
 ### PRR
-**Axians Portugal** · *Out 2024 – Jul 2025*
+**Axians Portugal** · *Oct 2024 – Jul 2025*
 - **Customer:** PRR
-- **Mission:** Maintenance and re-arquitecture in order to improve performance
+- **Mission:** Maintenance and re-architecture in order to improve performance
 - **Role:** Tech Leader
 
 ### SPTD
-**Axians Portugal** · *Mar 2023 – Out 2024*
+**Axians Portugal** · *Mar 2023 – Oct 2024*
 - **Customer:** ADC - Agência para o Desenvolvimento e Coesão
 - **Mission:** Adaptation / Refactoring of the backoffice to make it also compatible with PT2030
 - **Role:** Senior Developer
