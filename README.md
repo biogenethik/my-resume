@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Location** | Castanheira do Ribatejo, Portugal |
 | **Birthday** | 11 March 1984 (42 years) |
+| **Location** | Castanheira do Ribatejo, Portugal |
 | **Contact** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-andrepepper-blue?logo=linkedin)](https://www.linkedin.com/in/andrepepper/) |
 
 ## About
@@ -19,13 +19,13 @@
 | | |
 |---|---|
 | **Languages** | C# · JavaScript · HTML · CSS |
-| **Frameworks** | .NET 8+ · .NET Framework · ASP.NET Core · Razor · Entity Framework Core · Hangfire |
+| **Frameworks** | .NET 8+ · .NET Framework · ASP.NET Core · Entity Framework Core · Hangfire · IdentityServer |
 | **Databases** | Microsoft SQL Server |
-| **Libraries** | jQuery · Bootstrap · Syncfusion · AutoMapper |
+| **Libraries** | jQuery · Bootstrap · Syncfusion |
 | **Lifecycle Management** | Azure DevOps · Jira · Git |
-| **AI** | GitHub Copilot |
+| **AI** | GitHub Copilot CLI |
 | **Development Tools** | Visual Studio · SQL Server Management Studio · Postman |
-| **Standards** | WCAG · SOLID · GDPR · ISO 27001 |
+| **Standards** | SOLID · WCAG · GDPR · ISO 27001 |
 | **Methodologies** | Agile · Scrum · Code Review · CI/CD · Clean Architecture · Design Patterns |
 | **Leadership** | Team Leadership · Technical Leadership · Coaching & Mentoring |
 
@@ -43,54 +43,51 @@
 *Jul 2025 – Present*
 - **Customer:** IGeFE – Instituto de Gestão Financeira da Educação, IP
 - **Role:** Tech Leader
-- **Mission:** Maintenance and re-architecture in order to improve performance
-- **Tech:** [TODO: e.g., C# · ASP.NET Core · SQL Server · Azure DevOps]
-- **Highlights:** [TODO: e.g., Reduced page load times by X%, redesigned critical modules]
+- **Mission:** Maintenance and re-architecture
+- **Tech:** ASP.NET Core · Entity Framework Core · SQL Server · Syncfusion · IdentityServer
+- **Highlights:** Developing and improving critical processes in terms of performance and re-architecture
 
 #### PRR - Plano de Recuperação e Resiliência
 *Oct 2024 – Jul 2025*
 - **Customer:** Recuperar Portugal
 - **Role:** Tech Leader
-- **Mission:** [TODO: describe the specific mission — current text is identical to ASE]
-- **Tech:** [TODO]
-- **Highlights:** [TODO]
+- **Mission:** Adaptation of an existing platform to a new context, including migration from SQL Server to MySQL and development of a standalone background service for cross-database synchronization
+- **Tech:** ASP.NET Core · Entity Framework Core · MySQL · IdentityServer
 
 #### SPTD
 *Mar 2023 – Oct 2024*
 - **Customer:** ADC – Agência para o Desenvolvimento e Coesão
 - **Role:** Senior Developer
-- **Mission:** Adaptation and refactoring of the backoffice to support PT2030
-- **Tech:** [TODO]
-- **Highlights:** [TODO]
+- **Mission:** Structural adaptation of a legacy application to support the PT2030 programme
+- **Tech:** ASP.NET MVC · SQL Server · WCF · REST
 
 #### Composables
 *Jul 2022 – Mar 2023*
 - **Customer:** ADC – Agência para o Desenvolvimento e Coesão
 - **Role:** Team/Tech Leader · Scrum Master · Senior Developer
 - **Mission:** Design and development of a generic backoffice platform for multiple clients to manage Community Funds 2030
-- **Tech:** [TODO]
-- **Highlights:** [TODO: e.g., Led a team of X developers, defined architecture from scratch]
+- **Tech:** ASP.NET Core · Blazor · Entity Framework Core · SQL Server · Azure DevOps Artifacts
 
 #### IDR's SIGMA
 *2021 – Mar 2023*
 - **Customer:** IDR – Instituto de Desenvolvimento Regional
-- **Role:** Developer
+- **Role:** Senior Developer
 - **Mission:** Maintenance and evolution of the PT2020 community fund management system for the Autonomous Region of Madeira
-- **Tech:** [TODO]
+- **Tech:** ASP.NET Web Forms · ADO.NET · SQL Server · REST · WCF · Reporting Services
 
 #### POCH Backoffice
 *2020 – 2021*
 - **Customer:** IGeFE – Instituto de Gestão Financeira da Educação
 - **Role:** Developer
 - **Mission:** Redesign of features with performance issues
-- **Tech:** [TODO]
+- **Tech:** ASP.NET Web Forms · SQL Server · Console Applications · WCF
 
 #### POSEUR's SIGMA
 *2020 – 2021*
 - **Customer:** POSEUR – Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos
 - **Role:** Developer
-- **Mission:** Refactoring of modules to better align with real customer needs
-- **Tech:** [TODO]
+- **Mission:** Refactoring of modules to better align with real customer needs; managed the team and customer relationship throughout the project
+- **Tech:** ASP.NET Web Forms · ASP.NET MVC · SQL Server · Reporting Services
 
 ---
 </details>
@@ -104,60 +101,60 @@
 #### CCDRN's SIGMA
 *2018 – 2020*
 - **Customer:** CCDR-N – Comissão de Coordenação e Desenvolvimento Regional do Norte
-- **Role:** Developer
+- **Role:** Team/Tech Leader
 - **Mission:** Troubleshooting, performance improvements, and ongoing maintenance
-- **Tech:** [TODO]
+- **Tech:** ASP.NET Web Forms · ASP.NET MVC · SQL Server · Reporting Services
+- **Highlights:** Led satellite teams working on similar projects for different customers
 
 #### Balcão 2020
 *Jan 2014 – Jan 2018*
 - **Customer:** ADC – Agência para o Desenvolvimento e Coesão
-- **Role:** [TODO: "Developer" or "Lead Developer"? Mission says you led the development]
+- **Role:** Team/Tech Leader · Scrum Master
 - **Mission:** Development of the portal for applying to Regional and Thematic Operational Programs funded by European Structural and Investment Funds (FEEI)
-- **Tech:** [TODO]
-- **Highlights:** [TODO: this was a 4-year project — worth highlighting achievements]
+- **Tech:** ASP.NET MVC · SQL Server · WCF · Reporting Services
+- **Highlights:** Coordinated across a large ecosystem of applications with multiple companies working in parallel; designed and maintained a Master SOAP API consumed by many clients, implementing complex requirements into flexible structure
 
 #### EQ BEI
 *2013 – 2014*
 - **Customer:** ex-IFDR (now ADC – Agência para o Desenvolvimento e Coesão)
 - **Role:** Developer
 - **Mission:** Development of a platform for applications under the "Empréstimo-Quadro" between BEI and Portugal
-- **Tech:** [TODO]
+- **Tech:** ASP.NET Web Forms · Entity Framework · WCF · SQL Server
 
 #### QREN EQ Information System
 *Jan 2010 – Sep 2013*
 - **Customer:** ex-IFDR (now ADC – Agência para o Desenvolvimento e Coesão)
 - **Role:** Developer
 - **Mission:** Development of WCF Services for interoperability with external entities; maintenance of web platforms
-- **Tech:** [TODO]
+- **Tech:** ASP.NET Web Forms · WCF · SQL Server
 
 #### GESTURBE
 *2012*
 - **Customer:** CML – Câmara Municipal de Lisboa
 - **Role:** Developer
-- **Mission:** [TODO: describe what the project was about]
-- **Tech:** [TODO]
+- **Mission:** Implementation of a Citizen ID card recognition system in a web application
+- **Tech:** VB.NET · WPF · ADO.NET · SQL Server
 
 #### IDR's Frontoffice and Backoffice for QREN
 *2010 – 2011*
 - **Customer:** IDR – Instituto de Desenvolvimento Regional
 - **Role:** Developer
 - **Mission:** Maintenance and evolution of the QREN community fund management system for the Autonomous Region of Madeira
-- **Tech:** [TODO]
+- **Tech:** ASP.NET Web Forms · ADO.NET · SQL Server
 
 #### Empresa na Hora
 *2010*
 - **Customer:** ITIJ – Instituto das Tecnologias de Informação na Justiça
 - **Role:** Developer
-- **Mission:** Migration of web services from .asmx to WCF (.svc)
-- **Tech:** [TODO]
+- **Mission:** Migration of ASMX Web services to WCF
+- **Tech:** WCF · SQL Server
 
 #### eCensos 2011
 *2008 – 2010*
 - **Customer:** INE – Instituto Nacional de Estatística
 - **Role:** Developer
 - **Mission:** Development of a platform enabling Portuguese citizens to complete the national census digitally for the first time
-- **Tech:** [TODO]
-- **Highlights:** [TODO: this is a high-impact, nationally visible project — worth highlighting]
+- **Tech:** ASP.NET Web Forms · Oracle · Crystal Reports
 
 ---
 </details>
@@ -171,18 +168,18 @@
 #### BAPS — Budgets, Assets and Purchase System
 *2006 – 2007*
 - **Role:** Developer
-- **Tech:** [TODO]
+- **Tech:** WinForms · SQL Server
 
 #### Web Platform for Internal Expense Management
 *2007 – 2008*
 - **Customer:** Danone
 - **Role:** Developer
-- **Tech:** [TODO]
+- **Tech:** ASP.NET Web Forms · SQL Server
 
 #### Web Platform for a Car Dealership
 *2007 – 2008*
 - **Role:** Developer
-- **Tech:** [TODO]
+- **Tech:** PHP · MySQL
 ---
 
 </details>
@@ -215,7 +212,7 @@
 
 | Degree | Institution |
 |---|---|
-| Curso de Especialização Tecnológica (CET nivel 4) — **Programação** | CITEFORMA, Lisboa |
+| Curso de Especialização Tecnológica (CET level 4) — **Programação** | CITEFORMA, Lisboa |
 | Curso Profissional — **Análise e Programação de Sistemas de Informação** | CITEFORMA, Lisboa |
 | Ensino Secundário — **Artes** | Escola Dr. Vasco Moniz, Vila Franca de Xira |
 
