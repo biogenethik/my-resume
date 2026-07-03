@@ -7,22 +7,22 @@
 ## About
 
 - Senior Software Engineer with 20 years of experience
-- Assumed roles as Developer, Tech Leader, Architect
-- Mostly worked in the government sector, specifically with European Structural and Investment Funds (ESIF)
+- Assumed roles as Developer, Tech Leader, Architect, Scrum Master
 - Motivated about delivering high-quality solutions
 - Passionate about coaching/mentoring juniors
 
 
-## Main Skills
+## Main Skills and Tools
 
 | | |
 |---|---|
 | **Languages** | C# · JavaScript · HTML · CSS |
-| **Frameworks** | .NET 8+ · .NET Framework · ASP.NET Core · Razor · Entity Framework Core|
-| **Databases** | Microsoft SQL Server · MySQL |
+| **Frameworks** | .NET 8+ · .NET Framework · ASP.NET Core · Razor · Entity Framework Core · Hangfire |
+| **Databases** | Microsoft SQL Server |
 | **Libraries** | jQuery · Bootstrap · Syncfusion · AutoMapper |
-| **Lifecycle Management** | Azure DevOps · Jira |
+| **Lifecycle Management** | Azure DevOps · Jira · Git |
 | **AI** | GitHub Copilot |
+| **Development Tools** | Visual Studio · SQL Server Management Studio · Postman |
 | **Standards** | WCAG · SOLID |
 | **Methodologies** | Scrum · Code Review |
 | **Leadership** | Team Leadership · Technical Leadership · Coaching & Mentoring |
@@ -49,21 +49,17 @@
 
 ## Courses
 
-### Recent
 - GitHub Copilot (Pluralsight)
 - Dependency Injection (Pluralsight)
+- Compliance ISO 27001
 - Risk Management
-
-### Legacy
 - 10263A: Developing WCF with VS2010
 - 2310C: Developing Web Applications using MSVS 2008
 - 2956B: Core Foundations of MS.NET 2.0 Development
 - 2957B: Advanced Foundations of MS.NET 2.0 Development
 - 6158C: Updating your SQL Server Skills to SQL Server 2008
 - 6463A: VS 2008 ASP.NET 3.5
-- Compliance ISO 27001
 - M50066A: LINQ with C# 3.0
-
 
 
 ## Education
@@ -82,16 +78,6 @@ Escola Dr. Vasco Moniz, Vila Franca de Xira
 
 - **Portuguese** — Native
 - **English** — Professional working proficiency
-
-
-## Personal Interests
-
-- Competitive board gaming
-- Swimming
-- Nature exploration (waterfalls and hiking)
-- Traveling
-- Visual arts — painting on canvas (has participated in exhibitions)
-
 
 ## Projects
 
