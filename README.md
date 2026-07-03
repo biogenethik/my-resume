@@ -6,39 +6,114 @@
 
 ## About
 
-- Senior Software Engineer with 20 years of experience in the Microsoft technology stack, specializing in .NET, C#, ASP.NET, and SQL Server.
-- Started in 2006 with Windows Forms and .NET 1.1 and has since followed the evolution of the platform through to .NET Core 8+.
-- Experienced in developing and leading complex enterprise applications spanning web applications, APIs, and background processes.
-- Passionate about coaching/mentoring and delivering high-quality solutions.
-- Assumed the roles of Developer, Tech Leader, Scrum Master, Architect
-- Mostly working in the Government sector, specifically with European Structural and Investment Funds (ESIF)
+- Senior Software Engineer with 20 years of experience
+- Assumed roles as Developer, Tech Leader, Architect
+- Mostly worked on government sector, specifically with European Structural and Investment Funds (ESIF)
+- Motivated about delivering high-quality solutions
+- Passionate about coaching/mentoring juniors
+
+---
+
+## Main Skills
+
+| | |
+|---|---|
+| **Languages** | C# · JavaScript · HTML · CSS |
+| **Frameworks** | .NET 8+ · .NET Framework · ASP.NET Core · Razor · Entity Framework · WPF |
+| **Databases** | Microsoft SQL Server · MySQL |
+| **Cloud** | Azure DevOps |
+| **Libraries** | jQuery · Bootstrap · Syncfusion · AutoMapper |
+| **AI** | GitHub Copilot |
+| **Methodologies** | Scrum · SOLID · Code Review · WCAG |
+| **Leadership** | Team Leadership · Technical Leadership · Coaching & Mentoring |
+___
+
+## Experience
+
+| Company | Period | Roles |
+|---|---|---|
+| **Axians Portugal** | 2020 – Present | Senior Developer · Tech Leader · Architect |
+| **Novabase** | 2008 – 2020 | Developer · Tech Leader · Scrum Master |
+| **TEAMSOFT Assessoria Informática** | 2006 – 2008 | Developer |
+
+---
+
+## Certifications
+
+| Certification | Issuer | Date | Credential ID |
+|---|---|---|---|
+| Certified Scrum Master | Scrum Alliance | May 2015 | 000418422 |
+| .NET Framework 3.5, ASP.NET Applications | Microsoft | Aug 2011 | D250-7285 |
+| .NET Framework 4, Service Communication Applications | Microsoft | Sep 2011 | D504-0169 |
+
+---
+
+## Courses
+
+### Recent
+- GitHub Copilot (Pluralsight)
+- Dependency Injection (Pluralsight)
+- Risk Management
+
+### Legacy
+- 10263A: Developing WCF with VS2010
+- 2310C: Developing Web Applications using MSVS 2008
+- 2956B: Core Foundations of MS.NET 2.0 Development
+- 2957B: Advanced Foundations of MS.NET 2.0 Development
+- 6158C: Updating your SQL Server Skills to SQL Server 2008
+- 6463A: VS 2008 ASP.NET 3.5
+- Compliance ISO 27001
+- M50066A: LINQ with C# 3.0
 
 
 ---
 
-## Skills
+## Education
 
-| | |
-|---|---|
-| **Languages & Frameworks** | C# · .NET Framework · ASP.NET Core · ASP.NET MVC · ASP.NET Razor · Blazor · Entity Framework · REST APIs · WPF · JavaScript · HTML · CSS |
-| **Databases** | Microsoft SQL Server · MySQL |
-| **Cloud & DevOps** | Microsoft Azure · Azure DevOps · CI/CD Pipelines · Azure Artifacts / Feeds |
-| **Tools & Libraries** | jQuery · Bootstrap · Syncfusion . AutoMapper|
-| **Methodologies & Practices** | Scrum · SOLID Design Principles · Code Review · Optimization · WCAG · Architecture · Technical Solution Design |
-| **Leadership** | Team Leadership · Technical Leadership · Coaching & Mentoring |
-| **Legacy** | ASP.NET Web Forms · WinForms · WCF · SOAP Services · Crystal Reports |
-___
+**Curso de Especialização Técnologica (CET nivel 4) -> Programação**
+CITEFORMA, Lisboa
+
+**Curso Profissional -> Análise e Programação de Sistemas de Informação**
+CITEFORMA, Lisboa
+
+**Ensino Secundário -> Artes**
+Escola Dr. Vasco Moniz, Vila Franca de Xira
+
+---
+
+## Languages
+
+- **Portuguese** — Native
+- **English** — Professional working proficiency
+
+---
+
+## Personal Interests
+
+- Competitive board gaming
+- Swimming
+- Nature exploration (waterfalls and hiking)
+- Traveling
+- Visual arts — painting on canvas (has participated in exhibitions)
+
+---
 
 ## Projects
 
 ### ASE Backoffice
-**Axians Portugal** · *Dec 2025 – Present*
+**Axians Portugal** · *Jul 2025 – Present*
 - **Customer:** IGeFE – Instituto de Gestão Financeira da Educação, IP
 - **Mission:** Maintenance and re-arquitecture in order to improve performance
 - **Role:** Tech Leader
 
+### PRR
+**Axians Portugal** · *Out 2024 – Jul 2025*
+- **Customer:** PRR
+- **Mission:** Maintenance and re-arquitecture in order to improve performance
+- **Role:** Tech Leader
+
 ### SPTD
-**Axians Portugal** · *Mar 2023 – Dec 2025*
+**Axians Portugal** · *Mar 2023 – Out 2024*
 - **Customer:** ADC - Agência para o Desenvolvimento e Coesão
 - **Mission:** Adaptation / Refactoring of the backoffice to make it also compatible with PT2030
 - **Role:** Senior Developer
@@ -126,62 +201,3 @@ ___
 ### BAPS - Budgets, Assets and Purchase System
 **TEAMSOFT Assessoria Informática** · *2006 – 2007*
 - **Role:** Developer
-
----
-
-## Certifications
-
-| Certification | Issuer | Date | Credential ID |
-|---|---|---|---|
-| Certified Scrum Master | Scrum Alliance | May 2015 | 000418422 |
-| .NET Framework 3.5, ASP.NET Applications | Microsoft | Aug 2011 | D250-7285 |
-| .NET Framework 4, Service Communication Applications | Microsoft | Sep 2011 | D504-0169 |
-
----
-
-## Courses
-
-### Recent
-- GitHub Copilot (Pluralsight)
-- Dependency Injection (Pluralsight)
-
-### Microsoft Official Curriculum
-- 10263A: Developing WCF with VS2010
-- 2310C: Developing Web Applications using MSVS 2008
-- 2956B: Core Foundations of MS.NET 2.0 Development
-- 2957B: Advanced Foundations of MS.NET 2.0 Development
-- 6158C: Updating your SQL Server Skills to SQL Server 2008
-- 6463A: VS 2008 ASP.NET 3.5
-- Compliance ISO 27001
-- M50066A: LINQ with C# 3.0
-- Risk Management
-
----
-
-## Education
-
-**Especialização Profissional em Programação**
-CITEFORMA
-
-**Curso Profissional de Programação e Análise de Sistemas de Informação**
-CITEFORMA
-
-**12º Ano — Artes**
-Escola Dr. Vasco Moniz, Vila Franca de Xira
-
----
-
-## Languages
-
-- **Portuguese** — Native
-- **English** — Professional working proficiency
-
----
-
-## Personal Interests
-
-- Competitive board gaming
-- Swimming
-- Nature exploration (waterfalls and hiking)
-- Traveling
-- Visual arts — painting on canvas (has participated in exhibitions)
