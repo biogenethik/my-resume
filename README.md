@@ -43,9 +43,9 @@
 *Jul 2025 – Present*
 - **Customer:** IGeFE – Instituto de Gestão Financeira da Educação, IP
 - **Role:** Tech Leader
-- **Mission:** Maintenance and re-architecture
-- **Tech:** ASP.NET Core · Entity Framework Core · SQL Server · Syncfusion · IdentityServer
-- **Highlights:** Developing and improving critical processes in terms of performance and re-architecture
+- **Mission:** Re-architecture of some components for improving critical processes in terms of performance; 
+- **Tech:** ASP.NET Core · Entity Framework Core · SQL Server · Syncfusion · IdentityServer · GitHub Copilot
+- **Highlights:** Integrated AI-assisted development with GitHub Copilot into the solution, including authoring all Copilot documentation and coding instructions
 
 #### PRR - Plano de Recuperação e Resiliência
 *Oct 2024 – Jul 2025*
