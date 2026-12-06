@@ -14,20 +14,26 @@
 - Passionate about coaching/mentoring juniors
 
 
-## Main Skills and Tools
+## Skills
 
-| | |
+| Category | Skills |
 |---|---|
 | **Languages** | C# · JavaScript · HTML · CSS |
 | **Frameworks** | .NET 8+ · .NET Framework · ASP.NET Core · Entity Framework Core · Hangfire · IdentityServer |
 | **Databases** | Microsoft SQL Server |
 | **Libraries** | jQuery · Bootstrap · Syncfusion |
-| **Lifecycle Management** | Azure DevOps · Jira · Git |
-| **AI** | GitHub Copilot CLI |
-| **Development Tools** | Visual Studio · SQL Server Management Studio · Postman |
 | **Standards** | SOLID · WCAG · GDPR · ISO 27001 |
 | **Methodologies** | Agile · Scrum · Code Review · CI/CD · Clean Architecture · Design Patterns |
+| **AI-Assisted Development** | Context Engineering · OpenSpec · GitHub Copilot Documentation & Coding Instructions · Custom AI Development Workflows |
 | **Leadership** | Team Leadership · Technical Leadership · Coaching & Mentoring |
+
+## Tools
+
+| Category | Tools |
+|---|---|
+| **Project and Source Control** | Azure DevOps · Jira · Git |
+| **Development** | Visual Studio · SQL Server Management Studio |
+| **AI-Assisted Development** | GitHub Copilot CLI · OpenSpec |
 
 
 
